@@ -2,6 +2,7 @@ import express from 'express';
 import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
 import path from 'node:path';
+import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { server as wisp } from '@mercuryworkshop/wisp-js/server';
 
@@ -12,7 +13,16 @@ const httpServer = createServer(app);
 const port = Number(process.env.PORT || 3000);
 
 function packageDir(name) {
-  return path.dirname(require.resolve(`${name}/package.json`));
+  // Resolve the package's public entry point, then walk upward to its
+  // physical package root. This avoids importing the unexported
+  // './package.json' subpath (which Scramjet intentionally blocks).
+  let current = path.dirname(require.resolve(name));
+  while (true) {
+    if (fs.existsSync(path.join(current, 'package.json'))) return current;
+    const parent = path.dirname(current);
+    if (parent === current) throw new Error(`Could not locate package root for ${name}`);
+    current = parent;
+  }
 }
 function staticPackage(route, name, subdir = '.') {
   const root = path.resolve(packageDir(name), subdir);
