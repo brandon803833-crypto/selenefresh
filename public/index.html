@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selene</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="moon">☾</span><span>selene</span></div>
+    <button class="nav active" id="homeButton">⌂ <span>Home</span></button>
+    <div class="side-label">LIBRARY</div>
+    <button class="nav category" data-category="Games">▣ <span>Games</span></button>
+    <button class="nav category" data-category="Apps">◈ <span>Apps</span></button>
+    <button class="nav category" data-category="Media">▷ <span>Media</span></button>
+    <div class="sidebar-bottom">Your browser, your space.</div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="window-dots"><i></i><i></i><i></i></div>
+      <div class="address-wrap"><button id="back" title="Back">←</button><button id="forward" title="Forward">→</button><button id="reload" title="Reload">↻</button><input id="address" placeholder="Search or enter a web address" autocomplete="off"><button id="go">Go</button></div>
+      <button class="home-small" id="homeTop">⌂</button>
+    </header>
+    <section id="startPage" class="start-page">
+      <div class="hero"><div class="hero-orb">☾</div><p class="eyebrow">WELCOME TO YOUR SPACE</p><h1>Where do you want<br>to go today?</h1><p class="sub">Open your favorite games, apps, and sites in one place.</p>
+        <div class="hero-search"><span>⌕</span><input id="quickSearch" placeholder="Search the web or enter a URL"><button id="quickGo">Go</button></div>
+      </div>
+      <div class="section-head"><div><p class="eyebrow">YOUR COLLECTION</p><h2 id="collectionTitle">Quick launch</h2></div><span class="hint">Choose an app to open it here</span></div>
+      <div class="tiles" id="tiles">
+        <button class="tile" data-url="https://google.com" data-category="Apps"><span class="tile-icon google">G</span><b>Google</b><small>Search the web</small></button>
+        <button class="tile" data-url="https://discord.com/app" data-category="Apps"><span class="tile-icon discord">◉</span><b>Discord</b><small>Community</small></button>
+        <button class="tile" data-url="https://reddit.com" data-category="Apps"><span class="tile-icon reddit">r</span><b>Reddit</b><small>Communities</small></button>
+        <button class="tile" data-url="https://youtube.com" data-category="Media"><span class="tile-icon youtube">▶</span><b>YouTube</b><small>Videos</small></button>
+        <button class="tile" data-url="https://spotify.com" data-category="Media"><span class="tile-icon spotify">♫</span><b>Spotify</b><small>Music</small></button>
+        <button class="tile" data-url="https://tiktok.com" data-category="Media" data-external="true"><span class="tile-icon tiktok">♪</span><b>TikTok</b><small>Opens official site in new tab</small></button>
+        <button class="tile" data-url="https://crazygames.com" data-category="Games"><span class="tile-icon games">✦</span><b>CrazyGames</b><small>Browser game portal</small></button>
+        <button class="tile" data-url="https://poki.com" data-category="Games"><span class="tile-icon poki">P</span><b>Poki</b><small>Browser game portal</small></button>
+        <button class="tile" data-url="https://www.coolmathgames.com" data-category="Games"><span class="tile-icon games">C</span><b>Coolmath Games</b><small>Casual games</small></button>
+        <button class="tile" data-url="https://www.miniclip.com" data-category="Games"><span class="tile-icon games">M</span><b>Miniclip</b><small>Game portal</small></button>
+        <button class="tile" data-url="https://www.addictinggames.com" data-category="Games"><span class="tile-icon games">A</span><b>Addicting Games</b><small>Web games</small></button>
+        <button class="tile" data-url="https://www.newgrounds.com/games" data-category="Games"><span class="tile-icon games">N</span><b>Newgrounds</b><small>Indie games</small></button>
+        <button class="tile" data-url="https://agar.io" data-category="Games"><span class="tile-icon games">A</span><b>Agar.io</b><small>Multiplayer</small></button>
+        <button class="tile" data-url="https://slither.io" data-category="Games"><span class="tile-icon games">S</span><b>Slither.io</b><small>Multiplayer</small></button>
+        <button class="tile" data-url="https://shellshock.io" data-category="Games"><span class="tile-icon games">S</span><b>Shell Shockers</b><small>Online action game</small></button>
+        <button class="tile" data-url="https://krunker.io" data-category="Games"><span class="tile-icon games">K</span><b>Krunker</b><small>Online shooter</small></button>
+        <button class="tile" data-url="https://1v1.lol" data-category="Games"><span class="tile-icon games">1</span><b>1v1.LOL</b><small>Build and battle</small></button>
+        <button class="tile" data-url="https://chess.com" data-category="Games"><span class="tile-icon games">♞</span><b>Chess.com</b><small>Chess online</small></button>
+        <button class="tile" data-url="https://tetris.com/play-tetris" data-category="Games"><span class="tile-icon games">T</span><b>Tetris</b><small>Classic puzzle</small></button>
+        <button class="tile" data-url="https://play2048.co" data-category="Games"><span class="tile-icon games">2</span><b>2048</b><small>Number puzzle</small></button>
+        <button class="tile" data-url="https://skribbl.io" data-category="Games"><span class="tile-icon games">✎</span><b>Skribbl.io</b><small>Draw and guess</small></button>
+        <button class="tile" data-url="https://garticphone.com" data-category="Games"><span class="tile-icon games">G</span><b>Gartic Phone</b><small>Party drawing game</small></button>
+        <button class="tile" data-url="https://orteil.dashnet.org/cookieclicker/" data-category="Games"><span class="tile-icon games">🍪</span><b>Cookie Clicker</b><small>Idle game</small></button>
+        <button class="tile" data-url="https://littlealchemy2.com" data-category="Games"><span class="tile-icon games">⚗</span><b>Little Alchemy 2</b><small>Discovery puzzle</small></button>
+        <button class="tile" data-url="https://www.roblox.com" data-category="Games" data-external="true"><span class="tile-icon games">R</span><b>Roblox</b><small>Opens official site in new tab</small></button>
+      </div>
+      <p class="footnote">TikTok and Roblox open in a new tab. Other sites are attempted in the in-site browser; a website may still block proxy access, sign-in, or playback.</p>
+    </section>
+    <section id="browserPage" class="browser-page" hidden>
+      <div class="frame-title"><span class="live-dot"></span><span id="currentTitle">Browser</span><button id="openExternal">Open original site ↗</button></div>
+      <iframe id="browserFrame" title="In-site browser" allow="fullscreen; autoplay; clipboard-read; clipboard-write" referrerpolicy="no-referrer"></iframe>
+      <div id="frameNotice" class="frame-notice" hidden>This site may block being shown inside another page. Try the original-site button if it does not load.</div>
+    </section>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body></html>
